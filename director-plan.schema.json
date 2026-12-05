@@ -182,7 +182,8 @@
         "properties": {
           "fromShot": { "type": "string" },
           "toShot": { "type": "string" },
-          "type": { "type": "string", "enum": ["hardCut", "fade", "maskTransition", "matchCut", "morph"], "tStart": { "type": "number" },
+          "type": { "type": "string", "enum": ["hardCut", "fade", "maskTransition", "matchCut", "morph"] },
+          "tStart": { "type": "number" },
           "duration": { "type": "number" },
           "matchedAttrs": { "type": "array", "items": { "type": "string" }, "default": [] },
           "params": { "type": "object" }
@@ -232,7 +233,9 @@
       "required": ["type", "duration"],
       "additionalProperties": false,
       "properties": {
-        "type": { "type": "string", "enum": ["hardCut", "fade", "maskTransition", "matchCut", "morph"], "duration": { "type": "number" }, "params": { "type": "object" }
+        "type": { "type": "string", "enum": ["hardCut", "fade", "maskTransition", "matchCut", "morph"] },
+        "duration": { "type": "number" },
+        "params": { "type": "object" }
       }
     },
     "contract": {
